@@ -1,1 +1,1 @@
-Welcome to the college-league-projeto-principal wiki!
+Página Principal do projeto College League
