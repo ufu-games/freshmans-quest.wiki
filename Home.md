@@ -5,3 +5,6 @@ Página Principal do projeto College League - aqui terão links para as demais p
 
 ## Referências
 [Ace Attorney](https://github.com/ufu-games/college-league-projeto-principal/wiki/Ace-Attorney)
+
+## Restrospectivas
+* [[13/10/2018|Retrospectiva 13 10 2018]]
