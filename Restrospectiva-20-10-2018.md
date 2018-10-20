@@ -30,3 +30,4 @@
 
 ### Pontos de ação
 * Criar documentação sobre o sistema de LevelManagement, e outros sistemas que talvez falte documentação (Wiki, comentário no código,...) 
+* Continuar o trabalho que está sendo feito
