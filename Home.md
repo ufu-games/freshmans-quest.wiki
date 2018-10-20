@@ -9,3 +9,4 @@ Página Principal do projeto College League - aqui terão links para as demais p
 ## Restrospectivas semanais
 * [[13/10/2018|Restrospectiva 13 10 2018]]
 * [[20/10/2018|Restrospectiva 20 10 2018]]
+* [[03/11/2018|Restrospectiva 03 11 2018]]
